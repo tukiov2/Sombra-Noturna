@@ -1,0 +1,38 @@
+# Créditos e licenças
+
+O site Sombra Noturna usa trabalho de outras pessoas, com licenças que o permitem. Aqui fica o que é de quem.
+
+## Caveira, corpo e coração em 3D
+
+Feitos a partir de BodyParts3D: "BodyParts3D, (c) The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan".
+<https://lifesciencedb.jp/bp3d/>
+
+Os ficheiros `tri/caveira.*.bin`, `tri/figura.*.bin`, `tri/mascara.*.bin` e `tri/coracao.*.bin` são adaptações desses modelos (juntos, simplificados, esculpidos e pintados de novo) e ficam com a mesma licença: Creative Commons Attribution-ShareAlike 2.1 Japan, <https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en>.
+
+## Movimento da figura em 3D
+
+The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+
+## Símbolos
+
+Os desenhos foram adaptados: passados a polígonos, simplificados e, nos emblemas, metidos dentro de molduras.
+
+- game-icons.net, de Lorc, Delapouite e outros autores: CC BY 3.0, <https://creativecommons.org/licenses/by/3.0/>
+- Font Awesome Free 6, de Fonticons, Inc.: ícones CC BY 4.0, <https://creativecommons.org/licenses/by/4.0/>
+- EmojiOne 2: CC BY 4.0, <https://creativecommons.org/licenses/by/4.0/>
+- Fluent Emoji, Copyright (c) Microsoft Corporation: licença MIT
+- Phosphor Icons, Copyright (c) 2023 Phosphor Icons: licença MIT
+- Health Icons, de Resolve to Save Lives: domínio público (CC0 1.0)
+- Nomes em português dos emoji: Unicode CLDR, Copyright © 2001–2026 Unicode, Inc., Unicode License v3, <https://www.unicode.org/license.txt>
+
+## Letras
+
+Marcellus, Commissioner e Kings: SIL Open Font License 1.1. O texto completo está em `fonts/LICENCAS.txt`.
+
+## Licença MIT (Fluent Emoji e Phosphor Icons)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
