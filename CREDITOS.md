@@ -7,11 +7,7 @@ O site Sombra Noturna usa trabalho de outras pessoas, com licenças que o permit
 Feitos a partir de BodyParts3D: "BodyParts3D, (c) The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan".
 <https://lifesciencedb.jp/bp3d/>
 
-Os ficheiros `tri/caveira.*.bin`, `tri/figura.*.bin`, `tri/mascara.*.bin`, `tri/coracao.*.bin` e `tri/deus.*.bin` são adaptações desses modelos (juntos, simplificados, esculpidos e pintados de novo) e ficam com a mesma licença: Creative Commons Attribution-ShareAlike 2.1 Japan, <https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en>.
-
-## Movimento da figura em 3D
-
-The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+Os ficheiros `tri/caveira.*.bin`, `tri/mascara.*.bin`, `tri/coracao.*.bin` e `tri/deus.*.bin` são adaptações desses modelos (juntos, simplificados, esculpidos e pintados de novo) e ficam com a mesma licença: Creative Commons Attribution-ShareAlike 2.1 Japan, <https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en>.
 
 ## Símbolos
 
