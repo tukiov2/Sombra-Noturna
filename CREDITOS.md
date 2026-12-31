@@ -20,6 +20,7 @@ Os desenhos foram adaptados: passados a polígonos, simplificados e, nos emblema
 - Phosphor Icons, Copyright (c) 2023 Phosphor Icons: licença MIT
 - Health Icons, de Resolve to Save Lives: domínio público (CC0 1.0)
 - Temaki, de Bryan Housel e colaboradores, e Maki, da Mapbox: domínio público (CC0 1.0)
+- Hieróglifos, sinais de alquimia, runas e outras letras antigas: desenhos adaptados das letras Noto Sans, Copyright The Noto Project Authors (Google): SIL Open Font License 1.1
 - Material Design Icons, de Pictogrammers: Apache License 2.0; o texto completo está em `LICENCA-APACHE-2.0.txt`. Os desenhos usados foram alterados (passados a polígonos e centrados)
 - Nomes em português dos emoji: Unicode CLDR, Copyright © 2001–2026 Unicode, Inc., Unicode License v3, <https://www.unicode.org/license.txt>
 
