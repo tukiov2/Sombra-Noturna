@@ -24,6 +24,17 @@ Os desenhos foram adaptados: passados a polígonos, simplificados e, nos emblema
 - Material Design Icons, de Pictogrammers: Apache License 2.0; o texto completo está em `LICENCA-APACHE-2.0.txt`. Os desenhos usados foram alterados (passados a polígonos e centrados)
 - Nomes em português dos emoji: Unicode CLDR, Copyright © 2001–2026 Unicode, Inc., Unicode License v3, <https://www.unicode.org/license.txt>
 
+## Língua portuguesa
+
+O site lê as descrições dos ataques com um ficheiro de palavras próprio (`lin.*.txt`), feito à mão e completado com dados adaptados destes trabalhos:
+
+- MorphoBr, de Leonel Figueiredo de Alencar, Bruno Cuconato, Alexandre Rademaker e colaboradores: Apache License 2.0, <https://github.com/LR-POR/MorphoBr>; o texto completo está em `LICENCA-APACHE-2.0.txt`. As formas foram filtradas e comprimidas
+- OpenWordnet-PT, de Valeria de Paiva, Alexandre Rademaker, Gerard de Melo e colaboradores: CC BY 4.0, <https://github.com/own-pt/openWordnet-PT>, construído a partir da Princeton WordNet 3.0 (Copyright 2006 by Princeton University)
+- Universal Dependencies, Portuguese-Bosque e Portuguese-GSD: CC BY-SA 4.0, <https://universaldependencies.org/>; só se usam contagens de classes de palavras
+- wordfreq, de Robyn Speer: código Apache License 2.0 e dados CC BY-SA 4.0, <https://github.com/rspeer/wordfreq>, que reúne, entre outros, Google Books Ngrams (<http://books.google.com/ngrams>), Wikipédia, Leeds Internet Corpus, ParaCrawl e OpenSubtitles (<http://www.opensubtitles.org/>)
+
+Por isso, o ficheiro `lin.*.txt` fica com a licença Creative Commons Attribution-ShareAlike 4.0 International, <https://creativecommons.org/licenses/by-sa/4.0/>.
+
 ## Letras
 
 Marcellus, Commissioner e Kings: SIL Open Font License 1.1. O texto completo está em `fonts/LICENCAS.txt`.
